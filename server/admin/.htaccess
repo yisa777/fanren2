@@ -1,0 +1,4 @@
+# Database credentials are NOT stored here. Set GAME_DB_DSN / GAME_DB_USER / GAME_DB_PASS
+# in your server environment (see server/README.md).
+Options -Indexes
+DirectoryIndex index.php
